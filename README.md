@@ -32,9 +32,7 @@
 <table>
   <tr><td align="right"><b>🧭 战略优先</b></td><td align="left">动手前先用矛盾论把问题拆到骨头，抓主要矛盾，再谈方案。</td></tr>
   <tr><td align="right"><b>⚡ 工程极简</b></td><td align="left">能一行解决绝不写十行；冗余是罪，过度设计是更大的罪。</td></tr>
-  <tr><td align="right"><b>🧩 系统控</b></td><td align="left">把工作环境当系统治理——记忆、工具链、自动化一条龙打理。</td></tr>
   <tr><td align="right"><b>📚 方法论爱好者</b></td><td align="left">毛选方法论（矛盾论 / 实践论）是日常思考的底层框架。</td></tr>
-  <tr><td align="right"><b>🎯 信条</b></td><td align="left">机器该干的，别让人干；能自办的不让人介入。</td></tr>
 </table>
 
 </div>
