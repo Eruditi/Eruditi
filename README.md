@@ -1,147 +1,94 @@
-# 🚀 Eruditi's Tech Hub
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Developer+%7C+AI+Enthusiast+%7C+Tech+Innovator&center=true&width=600&height=50&font=Monaco&color=00ff00" alt="Typing Animation" />
+
+<a href="https://github.com/Eruditi">
+  <img src="./assets/hero.svg" alt="Eruditi — 战略思维 · 工程极简 · 效率至上" width="100%"/>
+</a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=600&color=00E5FF&center=true&vCenter=true&width=720&lines=AI+%26+Software+Developer;Audio+AI+%C2%B7+Edge+Computing;Less+code%2C+more+leverage;Automate+the+repeatable%2C+ship+the+essential" alt="AI & Software Developer" width="720"/>
+
+<p>
+  <a href="https://github.com/Eruditi"><img src="https://img.shields.io/badge/GitHub-@Eruditi-0B0F1A?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=1D1138" alt="GitHub"/></a>
+  <a href="mailto:evildoerhacker@gmail.com"><img src="https://img.shields.io/badge/Email-%E7%9B%B4%E8%BF%9E-0B0F1A?style=for-the-badge&logo=gmail&logoColor=FF4D9D&labelColor=1D1138" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Eruditi&style=for-the-badge&color=8957e5&label=VIEWS" alt="Profile views"/>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/%E6%88%98%E7%95%A5%E6%80%9D%E7%BB%B4-8957E5?style=for-the-badge" alt="战略思维"/>
+  <img src="https://img.shields.io/badge/%E5%B7%A5%E7%A8%8B%E6%9E%81%E7%AE%80-00E5FF?style=for-the-badge" alt="工程极简"/>
+  <img src="https://img.shields.io/badge/%E8%87%AA%E5%8A%A8%E5%8C%96-2da44e?style=for-the-badge" alt="自动化"/>
+  <img src="https://img.shields.io/badge/%E7%9F%A5%E8%AF%86%E7%B3%BB%E7%BB%9F-8957E5?style=for-the-badge" alt="知识系统"/>
+  <img src="https://img.shields.io/badge/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7-1f6feb?style=for-the-badge" alt="效率工具"/>
+  <img src="https://img.shields.io/badge/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0-FF4D9D?style=for-the-badge" alt="深度学习"/>
+</p>
+
 </div>
 
-## 📟 Terminal Profile
-
-```bash
-┌──────────────────────────────────────────────────────────────┐
-│ Eruditi@GitHub:~$ whoami
-│ Eruditi - AI & Software Developer
-│
-│ Eruditi@GitHub:~$ skills
-│ Languages: Python, C, TypeScript, JavaScript, HTML/CSS
-│ Frameworks: PyQt5, React, Vite, Electron
-│ AI/ML: PyTorch, TensorFlow, Demucs, Spleeter
-│ Tools: Git, GitHub, FFmpeg, CUDA
-│
-│ Eruditi@GitHub:~$ projects
-│ 🎵 music_separator_app - AI audio separation tool
-│ 🔌 CE-MCP-Plugin - Cheat Engine AI integration
-│ 📹 ai-box - AI edge computing camera analysis
-│
-│ Eruditi@GitHub:~$ status
-│ 🟢 Active development
-│ 📈 Committing regularly
-│ 🤝 Open to collaboration
-└──────────────────────────────────────────────────────────────┘
-```
-
-## 🎯 Featured Projects
-
-### 🎵 [音乐多轨分离工具](https://github.com/Eruditi/music_separator_app)
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PyQt5" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-</div>
-- **Description**: A local audio separation desktop application using AI models to separate audio files into multiple tracks (vocals, instruments, etc.)
-- **Features**: Multi-track separation (2/4/6 tracks), real-time preview, GPU acceleration, batch processing
-- **Status**: Active development
-
-### 🔌 [CE MCP Plugin](https://github.com/Eruditi/CE-MCP-Plugin)
-<div align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-</div>
-- **Description**: A Cheat Engine plugin that implements Model Context Protocol (MCP), allowing AI models to interact with Cheat Engine
-- **Features**: Memory read/write, process management, AI integration
-- **Status**: Stable
-
-### 📹 [AI 边缘计算摄像头分析盒子](https://github.com/Eruditi/ai-box)
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-</div>
-- **Description**: AI edge computing camera analysis system with multiple intelligent algorithms covering person violation, environmental anomalies, perimeter alert, behavior alert, full structured analysis, and face recognition
-- **Features**: Multiple AI algorithms, real-time analysis, alert system
-- **Status**: Active development
-
-## 🛠 Tech Stack
+<h2 align="center">◈ PROFILE / 关于</h2>
 
 <div align="center">
-  <h3>🚀 Languages</h3>
-  <img src="https://skillicons.dev/icons?i=python,c,typescript,javascript,html,css" alt="Languages" />
-  
-  <h3>🧰 Frameworks</h3>
-  <img src="https://skillicons.dev/icons?i=pyqt,react,vite,electron" alt="Frameworks" />
-  
-  <h3>🤖 AI & ML</h3>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="AI Tools" />
-  
-  <h3>🔧 Dev Tools</h3>
-  <img src="https://skillicons.dev/icons?i=git,github,ffmpeg,cuda,windows,linux" alt="Tools" />
+
+<img src="https://avatars.githubusercontent.com/u/70245868?v=4&s=120" width="120" alt="avatar"/>
+
+<table>
+  <tr><td align="right"><b>🧭 战略优先</b></td><td align="left">动手前先用矛盾论把问题拆到骨头，抓主要矛盾，再谈方案。</td></tr>
+  <tr><td align="right"><b>⚡ 工程极简</b></td><td align="left">能一行解决绝不写十行；冗余是罪，过度设计是更大的罪。</td></tr>
+  <tr><td align="right"><b>🧩 系统控</b></td><td align="left">把工作环境当系统治理——记忆、工具链、自动化一条龙打理。</td></tr>
+  <tr><td align="right"><b>📚 方法论爱好者</b></td><td align="left">毛选方法论（矛盾论 / 实践论）是日常思考的底层框架。</td></tr>
+  <tr><td align="right"><b>🎯 信条</b></td><td align="left">机器该干的，别让人干；能自办的不让人介入。</td></tr>
+</table>
+
 </div>
 
-## 📊 GitHub Analytics
+<h2 align="center">◈ FEATURED / 精选项目</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eruditi&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="GitHub Stats" style="max-width: 400px;" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eruditi&layout=compact&theme=dark" alt="Top Languages" style="max-width: 300px;" />
+
+<a href="https://github.com/Eruditi/music_separator_app">
+  <img src="./assets/project-card.svg" alt="music_separator_app — AI 多轨音频分离 · GPU 加速实时预览" width="920"/>
+</a>
+
+<sub>点击卡片进入仓库 · Python · PyQt5 · PyTorch</sub>
+
 </div>
 
-## 🏆 Achievements
+<h2 align="center">◈ TOOLCHAIN / 工具链</h2>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/GitHub-Contributor-blue?style=for-the-badge&logo=github" alt="GitHub Contributor" />
-  <img src="https://img.shields.io/badge/AI-Enthusiast-purple?style=for-the-badge&logo=brain" alt="AI Enthusiast" />
-  <img src="https://img.shields.io/badge/Open%20Source-Contributor-green?style=for-the-badge&logo=opensource" alt="Open Source Contributor" />
-  <img src="https://img.shields.io/badge/Software-Developer-orange?style=for-the-badge&logo=code" alt="Software Developer" />
+
+<img src="https://skillicons.dev/icons?i=python,c,typescript,javascript,react,vite,electron,qt,pytorch,tensorflow,opencv,cuda,git,github&perline=9&theme=dark" alt="Python, C, TypeScript, JavaScript, React, Vite, Electron, Qt, PyTorch, TensorFlow, OpenCV, CUDA, Git, GitHub"/>
+
+<p>
+  <img src="https://img.shields.io/badge/focus-Audio%20AI-8957E5?style=flat-square" alt="Audio AI"/>
+  <img src="https://img.shields.io/badge/edge-realtime%20CV-00E5FF?style=flat-square" alt="Edge CV"/>
+  <img src="https://img.shields.io/badge/license-MIT-FF4D9D?style=flat-square" alt="MIT license"/>
+  <img src="https://img.shields.io/badge/status-BUILDING-2da44e?style=flat-square&logo=github" alt="Status building"/>
+</p>
+
 </div>
 
-## 📈 Contribution Graph
+<h2 align="center">◈ NOW / 正在做</h2>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Eruditi&theme=react-dark&area=true" alt="Contribution Graph" style="max-width: 800px;" />
+
+<table>
+  <tr><td align="left">🔭 把 <a href="https://github.com/Eruditi/music_separator_app"><b>music_separator_app</b></a> 打磨成丝滑的本地音频分离工具——GPU 加速，实时预览。</td></tr>
+  <tr><td align="left">🧠 深耕计算机视觉与边缘部署，让模型真正跑在端侧。</td></tr>
+  <tr><td align="left">⚡ 继续压脚本：重复劳动一键化，能自动的绝不动手。</td></tr>
+</table>
+
 </div>
 
-## 🐍 Contribution Snake
+<h2 align="center">◈ REACH ME / 找我</h2>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Eruditi/Eruditi/master/github-contribution-grid-snake.svg" alt="Contribution Snake" style="max-width: 800px;" />
+
+有想法、想合作、或纯粹想聊聊怎么把活干得更轻——欢迎来信。<br/><br/>
+📧 <a href="mailto:evildoerhacker@gmail.com"><b>evildoerhacker@gmail.com</b></a>
+
 </div>
 
-## 🎯 Current Focus
-
-- **🔊 Audio AI**: Enhancing AI capabilities in audio processing and separation
-- **📱 Edge Computing**: Developing more efficient edge computing solutions for AI
-- **💻 Desktop Integration**: Exploring new ways to integrate AI with desktop applications
-- **🌍 Open Source**: Contributing to open source projects and building community
-
-## 💡 Tech Philosophy
-
-> "Code is not just instructions, it's art. Every line should serve a purpose, every function should tell a story."
-
-## 📫 Contact
-
 <div align="center">
-  <a href="mailto:evildoerhacker@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Eruditi" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://github.com/Eruditi/music_separator_app" target="_blank">
-    <img src="https://img.shields.io/badge/Projects-FF6B6B?style=for-the-badge&logo=code&logoColor=white" alt="Projects" />
-  </a>
-</div>
 
-## 🔮 Tech Radar
+<img src="./assets/footer.svg" alt="少操心，多产出" width="100%"/>
 
-```
-┌──────────────────────────────────────────────────────────────┐
-│ 📡 Currently Exploring: WebAssembly, Rust, WebGPU
-│ 🔥 Hot Technologies: PyTorch 2.0, TensorFlow.js, Edge AI
-│ 📚 Learning: Computer Vision, Natural Language Processing
-│ 🎯 Goals: Build AI-powered desktop applications
-└──────────────────────────────────────────────────────────────┘
-```
-
----
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Eruditi.Eruditi" alt="Visitors" />
-  <p>Built with <span style="color: #ff0000;">❤️</span> and <span style="color: #00ff00;">code</span></p>
-  <p><em>"The future belongs to those who code it."</em></p>
 </div>

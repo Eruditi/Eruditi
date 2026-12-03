@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Eruditi — 战略思维 · 工程极简 · 效率至上</title>
+  <desc id="heroDesc">霓虹深空风格个人主页横幅，带呼吸光晕与流动波线</desc>
+  <defs>
+    <linearGradient id="hb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080B14"/>
+      <stop offset="52%" stop-color="#13172E"/>
+      <stop offset="100%" stop-color="#1D1138"/>
+    </linearGradient>
+    <radialGradient id="hc" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hm" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF4D9D" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FF4D9D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8957E5" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#8957E5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ht" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="46%" stop-color="#F2F6FF"/>
+      <stop offset="100%" stop-color="#FF4D9D"/>
+    </linearGradient>
+    <linearGradient id="hr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8957E5" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8957E5" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="hg" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#8A7EC7" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <filter id="hneon" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      @keyframes hbreathe { 0%,100% { opacity: .35 } 50% { opacity: .9 } }
+      @keyframes hbreathe2 { 0%,100% { opacity: .8 } 50% { opacity: .3 } }
+      @keyframes hflow { to { stroke-dashoffset: -160 } }
+      @keyframes hintro { from { opacity: 0 } to { opacity: 1 } }
+      .ga { animation: hbreathe 6s ease-in-out infinite; }
+      .gb { animation: hbreathe2 6s ease-in-out infinite; }
+      .gc { animation: hbreathe 8s ease-in-out infinite; }
+      .wave { animation: hflow 9s linear infinite; }
+      .intro { animation: hintro 1.6s ease-out both; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="230" fill="url(#hb)"/>
+  <rect width="1200" height="230" fill="url(#hg)"/>
+  <ellipse class="ga" cx="190" cy="105" rx="330" ry="170" fill="url(#hc)"/>
+  <ellipse class="gb" cx="1010" cy="125" rx="330" ry="170" fill="url(#hm)"/>
+  <ellipse class="gc" cx="600" cy="225" rx="450" ry="140" fill="url(#hp)"/>
+
+  <line x1="58" y1="30" x2="1142" y2="30" stroke="url(#hr)" stroke-width="1"/>
+  <circle cx="58" cy="30" r="3" fill="#00E5FF"/>
+  <circle cx="1142" cy="30" r="3" fill="#FF4D9D"/>
+  <g fill="#7E8CB5" font-family="Consolas, monospace" font-size="10" letter-spacing="2">
+    <text x="58" y="20">SYS.01 / PROFILE</text>
+    <text x="1142" y="20" text-anchor="end">ONLINE _</text>
+  </g>
+
+  <g class="intro">
+    <text x="600" y="116" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-size="66" font-weight="700" letter-spacing="12" fill="url(#ht)" filter="url(#hneon)">Eruditi</text>
+    <text x="600" y="156" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-size="14" letter-spacing="7" fill="#C8D4F2">STRATEGY · MINIMALISM · LEVERAGE</text>
+    <text x="600" y="186" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" letter-spacing="5" fill="#7E8CB5">战 略 思 维　·　工 程 极 简　·　效 率 至 上</text>
+  </g>
+
+  <path class="wave" d="M0 211 Q 150 191 300 211 T 600 211 T 900 211 T 1200 211" fill="none" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="14 10"/>
+  <path class="wave" d="M0 218 Q 150 236 300 218 T 600 218 T 900 218 T 1200 218" fill="none" stroke="#FF4D9D" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="8 14" style="animation-delay:-4s"/>
+</svg>
