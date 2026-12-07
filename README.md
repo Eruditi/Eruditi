@@ -58,20 +58,6 @@
 </div>
 
 <h2 align="center">◈ TOOLCHAIN / 工具链</h2>
-<h2 align="center">◈ OPEN SOURCE / 社区贡献</h2>
-<div align="center">
-<p>Bug-fix & feature PRs across the open-source stack — merged and in review:</p>
-<p>
-  <a href="https://github.com/pandas-dev/pandas"><b>pandas</b></a> ·
-  <a href="https://github.com/scipy/scipy"><b>scipy</b></a> ·
-  <a href="https://github.com/Qiskit/qiskit"><b>qiskit</b></a> ·
-  <a href="https://github.com/vllm-project/vllm"><b>vllm</b></a> ·
-  <a href="https://github.com/PrefectHQ/prefect"><b>prefect</b></a> ·
-  <a href="https://github.com/stanfordnlp/dspy"><b>dspy</b></a> ·
-  <a href="https://github.com/lmcinnes/umap"><b>umap</b></a> ·
-  <a href="https://github.com/NVIDIA/NVFlare"><b>NVFlare</b></a>
-</p>
-</div>
 
 
 <div align="center">
@@ -87,12 +73,26 @@
 
 </div>
 
+<h2 align="center">◈ OPEN SOURCE / 社区贡献</h2>
+<div align="center">
+<p>Bug-fix & feature PRs across the open-source stack — merged and in review:</p>
+<p>
+  <a href="https://github.com/pandas-dev/pandas"><b>pandas</b></a> ·
+  <a href="https://github.com/scipy/scipy"><b>scipy</b></a> ·
+  <a href="https://github.com/Qiskit/qiskit"><b>qiskit</b></a> ·
+  <a href="https://github.com/vllm-project/vllm"><b>vllm</b></a> ·
+  <a href="https://github.com/PrefectHQ/prefect"><b>prefect</b></a> ·
+  <a href="https://github.com/stanfordnlp/dspy"><b>dspy</b></a> ·
+  <a href="https://github.com/lmcinnes/umap"><b>umap</b></a> ·
+  <a href="https://github.com/NVIDIA/NVFlare"><b>NVFlare</b></a>
+</p>
+</div>
+
 <h2 align="center">◈ NOW / 正在做</h2>
 
 <div align="center">
 
 <table>
-  <tr><td align="left">🔭 把 <a href="https://github.com/Eruditi/music_separator_app"><b>music_separator_app</b></a> 打磨成丝滑的本地音频分离工具——GPU 加速，实时预览。</td></tr>
   <tr><td align="left">🔭 把 <a href="https://github.com/Eruditi/music_separator_app"><b>music_separator_app</b></a> 打磨成丝滑的本地音频分离工具——GPU 加速，实时预览。</td></tr>
   <tr><td align="left">🔌 围绕 <b>MCP 生态</b>做工具扩展——从 Cheat Engine 开始，把 AI 接进更多桌面软件。</td></tr>
   <tr><td align="left">🧠 深耕计算机视觉与边缘部署，让模型真正跑在端侧。</td></tr>
