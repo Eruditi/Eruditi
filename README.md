@@ -106,19 +106,6 @@
 </p>
 </div>
 
-<h2 align="center">◈ NOW / 正在做</h2>
-
-<div align="center">
-
-<table>
-  <tr><td align="left">🔭 把 <a href="https://github.com/Eruditi/music_separator_app"><b>music_separator_app</b></a> 打磨成丝滑的本地音频分离工具——GPU 加速，实时预览。</td></tr>
-  <tr><td align="left">🔌 围绕 <b>MCP 生态</b>做工具扩展——从 Cheat Engine 开始，把 AI 接进更多桌面软件。</td></tr>
-  <tr><td align="left">🧠 深耕计算机视觉与边缘部署，让模型真正跑在端侧。</td></tr>
-  <tr><td align="left">⚡ 继续压脚本：重复劳动一键化，能自动的绝不动手。</td></tr>
-</table>
-
-</div>
-
 <h2 align="center">◈ REACH ME / 找我</h2>
 
 <div align="center">
@@ -130,6 +117,6 @@
 
 <div align="center">
 
-<img src="./assets/footer.svg" alt="少操心，多产出" width="100%"/>
+<img src="./assets/footer.svg" alt="不堆功能，只堆价值" width="100%"/>
 
 </div>
