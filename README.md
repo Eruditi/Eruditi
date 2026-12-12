@@ -71,14 +71,16 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,typescript,javascript,react,vite,electron,qt,pytorch,tensorflow,opencv,cuda,git,github&perline=9&theme=dark" alt="Python, C, TypeScript, JavaScript, React, Vite, Electron, Qt, PyTorch, TensorFlow, OpenCV, CUDA, Git, GitHub"/>
+<img src="https://skillicons.dev/icons?i=python,c,lua,javascript,qt,pytorch,tensorflow,opencv,git,github&perline=5&theme=dark" alt="Python, C, Lua, JavaScript, Qt, PyTorch, TensorFlow, OpenCV, Git, GitHub"/>
 
 <p>
   <img src="https://img.shields.io/badge/focus-Audio%20AI-8957E5?style=flat-square" alt="Audio AI"/>
   <img src="https://img.shields.io/badge/edge-realtime%20CV-00E5FF?style=flat-square" alt="Edge CV"/>
   <img src="https://img.shields.io/badge/license-MIT-FF4D9D?style=flat-square" alt="MIT license"/>
-  <img src="https://img.shields.io/badge/status-BUILDING-2da44e?style=flat-square&logo=github" alt="Status building"/>
+  <img src="https://img.shields.io/badge/tools-175%20MCP%20tools-2da44e?style=flat-square&logo=github" alt="MCP tools"/>
 </p>
+
+<sub>FastAPI · ONNX Runtime · Ultralytics YOLOv8 · Demucs · Spleeter · FFmpeg · MCP</sub>
 
 </div>
 
@@ -117,6 +119,6 @@
 
 <div align="center">
 
-<img src="./assets/footer-v2.svg" alt="不堆功能，只堆价值" width="100%"/>
+<img src="./assets/footer-v3.svg" alt="不忘初心，方得始终" width="100%"/>
 
 </div>
