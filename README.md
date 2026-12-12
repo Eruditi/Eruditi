@@ -27,7 +27,7 @@
 
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/133208283?v=4&s=120" width="120" alt="avatar"/>
+<img src="./assets/avatar.jpg" width="120" alt="avatar"/>
 
 <table>
   <tr><td align="right"><b>🧭 战略优先</b></td><td align="left">动手前先用矛盾论把问题拆到骨头，抓主要矛盾，再谈方案。</td></tr>
