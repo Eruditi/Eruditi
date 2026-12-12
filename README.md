@@ -71,7 +71,11 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,lua,javascript,qt,pytorch,tensorflow,opencv,git,github&perline=5&theme=dark" alt="Python, C, Lua, JavaScript, Qt, PyTorch, TensorFlow, OpenCV, Git, GitHub"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,rust,lua,javascript,html,qt,pytorch,tensorflow,opencv&perline=11&theme=dark" alt="Python, C, C++, Rust, Lua, JavaScript, HTML, Qt, PyTorch, TensorFlow, OpenCV"/>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask,django,sqlite,redis,git,github,bash&perline=9&theme=dark" alt="Node.js, FastAPI, Flask, Django, SQLite, Redis, Git, GitHub, Bash"/>
+</p>
 
 <p>
   <img src="https://img.shields.io/badge/focus-Audio%20AI-8957E5?style=flat-square" alt="Audio AI"/>
@@ -80,7 +84,7 @@
   <img src="https://img.shields.io/badge/tools-175%20MCP%20tools-2da44e?style=flat-square&logo=github" alt="MCP tools"/>
 </p>
 
-<sub>FastAPI · ONNX Runtime · Ultralytics YOLOv8 · Demucs · Spleeter · FFmpeg · MCP</sub>
+<sub>ONNX Runtime · Ultralytics YOLOv8 · Demucs · Spleeter · FFmpeg · MCP — locally verifiable, not a wish list</sub>
 
 </div>
 
