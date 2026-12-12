@@ -117,6 +117,6 @@
 
 <div align="center">
 
-<img src="./assets/footer.svg" alt="不堆功能，只堆价值" width="100%"/>
+<img src="./assets/footer-v2.svg" alt="不堆功能，只堆价值" width="100%"/>
 
 </div>
