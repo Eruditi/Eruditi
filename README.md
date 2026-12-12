@@ -66,14 +66,6 @@
 
 </div>
 
-<h2 align="center">◈ CONTRIBUTION / 贡献轨迹</h2>
-
-<div align="center">
-
-<img src="./assets/github-contribution-grid-snake.svg" alt="GitHub 贡献曲线生成的贪吃蛇动画" width="880"/>
-
-</div>
-
 <h2 align="center">◈ TOOLCHAIN / 工具链</h2>
 
 
