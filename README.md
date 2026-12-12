@@ -27,7 +27,7 @@
 
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/70245868?v=4&s=120" width="120" alt="avatar"/>
+<img src="https://avatars.githubusercontent.com/u/133208283?v=4&s=120" width="120" alt="avatar"/>
 
 <table>
   <tr><td align="right"><b>🧭 战略优先</b></td><td align="left">动手前先用矛盾论把问题拆到骨头，抓主要矛盾，再谈方案。</td></tr>
@@ -49,11 +49,28 @@
   <a href="https://github.com/Eruditi/CE-MCP-Plugin"><img src="https://img.shields.io/badge/MCP-Cheat%20Engine-8957E5?style=for-the-badge" alt="MCP"/></a>
 </p>
 
+<p>
+  <a href="https://github.com/Eruditi/ai-box"><b>ai-box</b></a> — 边缘计算摄像头分析盒子：69 种 AI 算法在端侧实时跑，告警直接推企微 / 钉钉 / 飞书。
+</p>
+<p>
+  <a href="https://github.com/Eruditi/ai-box"><img src="https://img.shields.io/github/stars/Eruditi/ai-box?style=for-the-badge&logo=github&labelColor=1D1138" alt="stars"/></a>
+  <a href="https://github.com/Eruditi/ai-box"><img src="https://img.shields.io/github/forks/Eruditi/ai-box?style=for-the-badge&logo=github&labelColor=1D1138" alt="forks"/></a>
+  <a href="https://github.com/Eruditi/ai-box"><img src="https://img.shields.io/badge/Edge%20AI-00E5FF?style=for-the-badge" alt="Edge AI"/></a>
+</p>
+
 <a href="https://github.com/Eruditi/music_separator_app">
   <img src="./assets/project-card.svg" alt="music_separator_app — AI 多轨音频分离 · GPU 加速实时预览" width="920"/>
 </a>
 
 <sub>点击卡片进入仓库 · Python · PyQt5 · PyTorch</sub>
+
+</div>
+
+<h2 align="center">◈ CONTRIBUTION / 贡献轨迹</h2>
+
+<div align="center">
+
+<img src="./assets/github-contribution-grid-snake.svg" alt="GitHub 贡献曲线生成的贪吃蛇动画" width="880"/>
 
 </div>
 
@@ -75,16 +92,25 @@
 
 <h2 align="center">◈ OPEN SOURCE / 社区贡献</h2>
 <div align="center">
-<p>Bug-fix & feature PRs across the open-source stack — merged and in review:</p>
+<p>12 bug-fix & feature PRs across the open-source stack — <b>3 merged</b>, <b>2 in review</b>:</p>
 <p>
-  <a href="https://github.com/pandas-dev/pandas"><b>pandas</b></a> ·
-  <a href="https://github.com/scipy/scipy"><b>scipy</b></a> ·
-  <a href="https://github.com/Qiskit/qiskit"><b>qiskit</b></a> ·
-  <a href="https://github.com/vllm-project/vllm"><b>vllm</b></a> ·
-  <a href="https://github.com/PrefectHQ/prefect"><b>prefect</b></a> ·
-  <a href="https://github.com/stanfordnlp/dspy"><b>dspy</b></a> ·
-  <a href="https://github.com/lmcinnes/umap"><b>umap</b></a> ·
-  <a href="https://github.com/NVIDIA/NVFlare"><b>NVFlare</b></a>
+  <b>Merged</b> —
+  <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas</b></a> ·
+  <a href="https://github.com/lmcinnes/umap/pull/1381"><b>umap</b></a> ·
+  <a href="https://github.com/NVIDIA/NVFlare/pull/5964"><b>NVFlare</b></a>
+</p>
+<p>
+  <b>In review</b> —
+  <a href="https://github.com/vllm-project/vllm/pull/72495"><b>vllm</b></a> ·
+  <a href="https://github.com/stanfordnlp/dspy/pull/11040"><b>dspy</b></a>
+</p>
+<p>
+  Also filed (closed / superseded) in
+  <a href="https://github.com/pandas-dev/pandas">pandas</a> ·
+  <a href="https://github.com/scipy/scipy">scipy</a> ·
+  <a href="https://github.com/Qiskit/qiskit">qiskit</a> ·
+  <a href="https://github.com/PrefectHQ/prefect">prefect</a> ·
+  <a href="https://github.com/NVIDIA/NVFlare">NVFlare</a>
 </p>
 </div>
 
