@@ -89,27 +89,27 @@
 </div>
 
 <h2 align="center">◈ OPEN SOURCE / 社区贡献</h2>
+
 <div align="center">
-<p>12 bug-fix & feature PRs across the open-source stack — <b>3 merged</b>, <b>2 in review</b>:</p>
+
+<p><b>7 merged PRs</b> across pandas, umap, NVFlare, awesome-cpp — the small fixes that actually bit.</p>
+
 <p>
-  <b>Merged</b> —
-  <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas</b></a> ·
-  <a href="https://github.com/lmcinnes/umap/pull/1381"><b>umap</b></a> ·
-  <a href="https://github.com/NVIDIA/NVFlare/pull/5964"><b>NVFlare</b></a>
+  <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links ·
+  <a href="https://github.com/lmcinnes/umap/pull/1381"><b>umap#1381</b></a>: reject mismatched-shape ndarray before fit ·
+  <a href="https://github.com/NVIDIA/NVFlare/pull/5964"><b>NVFlare#5964</b></a>: load FedOpt config when optimizer_args is omitted
 </p>
+
 <p>
-  <b>In review</b> —
-  <a href="https://github.com/vllm-project/vllm/pull/72495"><b>vllm</b></a> ·
-  <a href="https://github.com/stanfordnlp/dspy/pull/11040"><b>dspy</b></a>
+  <a href="https://github.com/fffaraz/awesome-cpp/pull/1943"><b>awesome-cpp#1943</b></a>: uthash · <a href="https://github.com/fffaraz/awesome-cpp/pull/1942"><b>#1942</b></a>: eventpp · <a href="https://github.com/fffaraz/awesome-cpp/pull/1941"><b>#1941</b></a>: Apache Arrow ·
+  <a href="https://github.com/Eruditi/music_separator_app/pull/1"><b>music_separator_app#1</b></a>: README & app screenshot
 </p>
+
 <p>
-  Also filed (closed / superseded) in
-  <a href="https://github.com/pandas-dev/pandas">pandas</a> ·
-  <a href="https://github.com/scipy/scipy">scipy</a> ·
-  <a href="https://github.com/Qiskit/qiskit">qiskit</a> ·
-  <a href="https://github.com/PrefectHQ/prefect">prefect</a> ·
-  <a href="https://github.com/NVIDIA/NVFlare">NVFlare</a>
+  <img src="https://img.shields.io/badge/merged-7-2da44e?style=for-the-badge" alt="7 merged PRs"/>
+  <img src="https://img.shields.io/badge/repo-5-8957E5?style=for-the-badge" alt="5 repos"/>
 </p>
+
 </div>
 
 <h2 align="center">◈ REACH ME / 找我</h2>
