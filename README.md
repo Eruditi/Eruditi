@@ -101,7 +101,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/fffaraz/awesome-cpp/pull/1943"><b>awesome-cpp#1943</b></a>: uthash · <a href="https://github.com/fffaraz/awesome-cpp/pull/1942"><b>#1942</b></a>: eventpp · <a href="https://github.com/fffaraz/awesome-cpp/pull/1941"><b>#1941</b></a>: Apache Arrow ·
+  <a href="https://github.com/fffaraz/awesome-cpp/pull/1943"><b>awesome-cpp#1943</b></a>: uthash · <a href="https://github.com/fffaraz/awesome-cpp/pull/1942"><b>#1942</b></a>: eventpp · <a href="https://github.com/fffaraz/awesome-cpp/pull/1941"><b>#1941</b></a>: Apache Arrow<br/>
   <a href="https://github.com/Eruditi/music_separator_app/pull/1"><b>music_separator_app#1</b></a>: README & app screenshot
 </p>
 
