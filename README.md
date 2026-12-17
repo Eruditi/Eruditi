@@ -92,13 +92,14 @@
 
 <div align="center">
 
-<p><b>8 merged PRs</b> across pandas, umap, NVFlare, open-wearables, awesome-cpp — the small fixes that actually bit.</p>
+<p><b>9 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, awesome-cpp — the small fixes that actually bit.</p>
 
 <p>
   <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links<br/>
   <a href="https://github.com/lmcinnes/umap/pull/1381"><b>umap#1381</b></a>: reject mismatched-shape ndarray before fit<br/>
   <a href="https://github.com/NVIDIA/NVFlare/pull/5964"><b>NVFlare#5964</b></a>: load FedOpt config when optimizer_args is omitted<br/>
-  <a href="https://github.com/the-momentum/open-wearables/pull/2210"><b>open-wearables#2210</b></a>: carry the sync run window on sync.completed
+  <a href="https://github.com/the-momentum/open-wearables/pull/2210"><b>open-wearables#2210</b></a>: carry the sync run window on sync.completed<br/>
+  <a href="https://github.com/pypa/pipx/pull/2779"><b>pipx#2779</b></a>: list the directories a reset could not remove
 </p>
 
 <p>
@@ -107,8 +108,8 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/merged-8-2da44e?style=for-the-badge" alt="8 merged PRs"/>
-  <img src="https://img.shields.io/badge/repo-6-8957E5?style=for-the-badge" alt="6 repos"/>
+  <img src="https://img.shields.io/badge/merged-9-2da44e?style=for-the-badge" alt="9 merged PRs"/>
+  <img src="https://img.shields.io/badge/repo-7-8957E5?style=for-the-badge" alt="7 repos"/>
 </p>
 
 </div>
