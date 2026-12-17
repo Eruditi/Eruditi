@@ -92,12 +92,13 @@
 
 <div align="center">
 
-<p><b>7 merged PRs</b> across pandas, umap, NVFlare, awesome-cpp — the small fixes that actually bit.</p>
+<p><b>8 merged PRs</b> across pandas, umap, NVFlare, open-wearables, awesome-cpp — the small fixes that actually bit.</p>
 
 <p>
   <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links ·
   <a href="https://github.com/lmcinnes/umap/pull/1381"><b>umap#1381</b></a>: reject mismatched-shape ndarray before fit ·
-  <a href="https://github.com/NVIDIA/NVFlare/pull/5964"><b>NVFlare#5964</b></a>: load FedOpt config when optimizer_args is omitted
+  <a href="https://github.com/NVIDIA/NVFlare/pull/5964"><b>NVFlare#5964</b></a>: load FedOpt config when optimizer_args is omitted ·
+  <a href="https://github.com/the-momentum/open-wearables/pull/2210"><b>open-wearables#2210</b></a>: carry the sync run window on sync.completed
 </p>
 
 <p>
@@ -106,8 +107,8 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/merged-7-2da44e?style=for-the-badge" alt="7 merged PRs"/>
-  <img src="https://img.shields.io/badge/repo-5-8957E5?style=for-the-badge" alt="5 repos"/>
+  <img src="https://img.shields.io/badge/merged-8-2da44e?style=for-the-badge" alt="8 merged PRs"/>
+  <img src="https://img.shields.io/badge/repo-6-8957E5?style=for-the-badge" alt="6 repos"/>
 </p>
 
 </div>
