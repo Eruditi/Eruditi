@@ -95,9 +95,9 @@
 <p><b>8 merged PRs</b> across pandas, umap, NVFlare, open-wearables, awesome-cpp — the small fixes that actually bit.</p>
 
 <p>
-  <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links ·
-  <a href="https://github.com/lmcinnes/umap/pull/1381"><b>umap#1381</b></a>: reject mismatched-shape ndarray before fit ·
-  <a href="https://github.com/NVIDIA/NVFlare/pull/5964"><b>NVFlare#5964</b></a>: load FedOpt config when optimizer_args is omitted ·
+  <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links<br/>
+  <a href="https://github.com/lmcinnes/umap/pull/1381"><b>umap#1381</b></a>: reject mismatched-shape ndarray before fit<br/>
+  <a href="https://github.com/NVIDIA/NVFlare/pull/5964"><b>NVFlare#5964</b></a>: load FedOpt config when optimizer_args is omitted<br/>
   <a href="https://github.com/the-momentum/open-wearables/pull/2210"><b>open-wearables#2210</b></a>: carry the sync run window on sync.completed
 </p>
 
