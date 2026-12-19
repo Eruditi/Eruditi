@@ -92,7 +92,7 @@
 
 <div align="center">
 
-<p><b>11 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, tox, awesome-cpp — the small fixes that actually bit.</p>
+<p><b>12 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, tox, awesome-cpp, ai-box — the small fixes that actually bit.</p>
 
 <p>
   <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links<br/>
@@ -106,12 +106,13 @@
 
 <p>
   <a href="https://github.com/fffaraz/awesome-cpp/pull/1943"><b>awesome-cpp#1943</b></a>: uthash · <a href="https://github.com/fffaraz/awesome-cpp/pull/1942"><b>#1942</b></a>: eventpp · <a href="https://github.com/fffaraz/awesome-cpp/pull/1941"><b>#1941</b></a>: Apache Arrow<br/>
+  <a href="https://github.com/Eruditi/ai-box/pull/25"><b>ai-box#25</b></a>: key the alert store singleton by database path<br/>
   <a href="https://github.com/Eruditi/music_separator_app/pull/1"><b>music_separator_app#1</b></a>: README & app screenshot
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/merged-11-2da44e?style=for-the-badge" alt="11 merged PRs"/>
-  <img src="https://img.shields.io/badge/repo-8-8957E5?style=for-the-badge" alt="8 repos"/>
+  <img src="https://img.shields.io/badge/merged-12-2da44e?style=for-the-badge" alt="12 merged PRs"/>
+  <img src="https://img.shields.io/badge/repo-9-8957E5?style=for-the-badge" alt="9 repos"/>
 </p>
 
 </div>
