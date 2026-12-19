@@ -92,7 +92,7 @@
 
 <div align="center">
 
-<p><b>12 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, tox, awesome-cpp, ai-box — the small fixes that actually bit.</p>
+<p><b>13 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, tox, awesome-cpp, ai-box — the small fixes that actually bit.</p>
 
 <p>
   <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links<br/>
@@ -102,6 +102,7 @@
   <a href="https://github.com/pypa/pipx/pull/2779"><b>pipx#2779</b></a>: list the directories a reset could not remove<br/>
   <a href="https://github.com/tox-dev/tox/pull/4760"><b>tox#4760</b></a>: mask the credentials in a rejected dependency URL<br/>
   <a href="https://github.com/tox-dev/tox/pull/4776"><b>tox#4776</b></a>: stop printing secrets from the resolved config
+  <a href="https://github.com/tox-dev/tox/pull/4786"><b>tox#4786</b></a>: expand INI ranges with spaces around the dash<br/>
 </p>
 
 <p>
