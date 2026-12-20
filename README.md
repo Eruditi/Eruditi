@@ -92,7 +92,7 @@
 
 <div align="center">
 
-<p><b>14 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, pipenv, tox, awesome-cpp, ai-box — the small fixes that actually bit.</p>
+<p><b>14 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, pipenv, tox, awesome-cpp, ai-box, music_separator_app — the small fixes that actually bit.</p>
 
 <p>
   <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links<br/>
