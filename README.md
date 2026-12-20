@@ -71,7 +71,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,rust,lua,javascript,html,qt,pytorch,tensorflow,opencv&perline=11&theme=dark" alt="Python, C, C++, Rust, Lua, JavaScript, HTML, Qt, PyTorch, TensorFlow, OpenCV"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,rust,lua,javascript,html,qt,pytorch,opencv&perline=10&theme=dark" alt="Python, C, C++, Rust, Lua, JavaScript, HTML, Qt, PyTorch, OpenCV"/>
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask,django,sqlite,redis,git,github,bash&perline=9&theme=dark" alt="Node.js, FastAPI, Flask, Django, SQLite, Redis, Git, GitHub, Bash"/>
