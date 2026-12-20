@@ -84,7 +84,7 @@
   <img src="https://img.shields.io/badge/tools-175%20MCP%20tools-2da44e?style=flat-square&logo=github" alt="MCP tools"/>
 </p>
 
-<sub>ONNX Runtime · Ultralytics YOLOv8 · Demucs · Spleeter · FFmpeg · MCP — locally verifiable, not a wish list</sub>
+<sub>ONNX Runtime · Ultralytics YOLOv8 · Demucs · FFmpeg · MCP — locally verifiable, not a wish list</sub>
 
 </div>
 
@@ -101,7 +101,7 @@
   <a href="https://github.com/the-momentum/open-wearables/pull/2210"><b>open-wearables#2210</b></a>: carry the sync run window on sync.completed<br/>
   <a href="https://github.com/pypa/pipx/pull/2779"><b>pipx#2779</b></a>: list the directories a reset could not remove<br/>
   <a href="https://github.com/tox-dev/tox/pull/4760"><b>tox#4760</b></a>: mask the credentials in a rejected dependency URL<br/>
-  <a href="https://github.com/tox-dev/tox/pull/4776"><b>tox#4776</b></a>: stop printing secrets from the resolved config
+  <a href="https://github.com/tox-dev/tox/pull/4776"><b>tox#4776</b></a>: stop printing secrets from the resolved config<br/>
   <a href="https://github.com/tox-dev/tox/pull/4786"><b>tox#4786</b></a>: expand INI ranges with spaces around the dash<br/>
   <a href="https://github.com/pypa/pipenv/pull/6932"><b>pipenv#6932</b></a>: reject a pylock that has no packages array<br/>
 </p>
