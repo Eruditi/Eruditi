@@ -92,7 +92,7 @@
 
 <div align="center">
 
-<p><b>13 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, tox, awesome-cpp, ai-box — the small fixes that actually bit.</p>
+<p><b>14 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, pipenv, tox, awesome-cpp, ai-box — the small fixes that actually bit.</p>
 
 <p>
   <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links<br/>
@@ -103,6 +103,7 @@
   <a href="https://github.com/tox-dev/tox/pull/4760"><b>tox#4760</b></a>: mask the credentials in a rejected dependency URL<br/>
   <a href="https://github.com/tox-dev/tox/pull/4776"><b>tox#4776</b></a>: stop printing secrets from the resolved config
   <a href="https://github.com/tox-dev/tox/pull/4786"><b>tox#4786</b></a>: expand INI ranges with spaces around the dash<br/>
+  <a href="https://github.com/pypa/pipenv/pull/6932"><b>pipenv#6932</b></a>: reject a pylock that has no packages array<br/>
 </p>
 
 <p>
@@ -112,8 +113,8 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/merged-12-2da44e?style=for-the-badge" alt="12 merged PRs"/>
-  <img src="https://img.shields.io/badge/repo-9-8957E5?style=for-the-badge" alt="9 repos"/>
+  <img src="https://img.shields.io/badge/merged-14-2da44e?style=for-the-badge" alt="14 merged PRs"/>
+  <img src="https://img.shields.io/badge/repo-10-8957E5?style=for-the-badge" alt="10 repos"/>
 </p>
 
 </div>
