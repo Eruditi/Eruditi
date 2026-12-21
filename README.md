@@ -92,7 +92,7 @@
 
 <div align="center">
 
-<p><b>14 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, pipenv, tox, awesome-cpp, ai-box, music_separator_app — the small fixes that actually bit.</p>
+<p><b>16 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, pipenv, tox, sqlfluff, awesome-cpp, ai-box, music_separator_app — the small fixes that actually bit.</p>
 
 <p>
   <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links<br/>
@@ -102,7 +102,8 @@
   <a href="https://github.com/pypa/pipx/pull/2779"><b>pipx#2779</b></a>: list the directories a reset could not remove<br/>
   <a href="https://github.com/tox-dev/tox/pull/4760"><b>tox#4760</b></a>: mask the credentials in a rejected dependency URL<br/>
   <a href="https://github.com/tox-dev/tox/pull/4776"><b>tox#4776</b></a>: stop printing secrets from the resolved config<br/>
-  <a href="https://github.com/tox-dev/tox/pull/4786"><b>tox#4786</b></a>: expand INI ranges with spaces around the dash<br/>
+  <a href="https://github.com/tox-dev/tox/pull/4786"><b>tox#4786</b></a>: expand INI ranges with spaces around the dash<br/>  <a href="https://github.com/pypa/pipenv/pull/6935"><b>pipenv#6935</b></a>: keep -e for editable deps when the directory is absent<br/>
+  <a href="https://github.com/sqlfluff/sqlfluff/pull/9583"><b>sqlfluff#9583</b></a>: skip fixes for unparsable SQL in the Linter API<br/>
   <a href="https://github.com/pypa/pipenv/pull/6932"><b>pipenv#6932</b></a>: reject a pylock that has no packages array<br/>
 </p>
 
@@ -113,8 +114,8 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/merged-14-2da44e?style=for-the-badge" alt="14 merged PRs"/>
-  <img src="https://img.shields.io/badge/repo-10-8957E5?style=for-the-badge" alt="10 repos"/>
+  <img src="https://img.shields.io/badge/merged-16-2da44e?style=for-the-badge" alt="16 merged PRs"/>
+  <img src="https://img.shields.io/badge/repo-11-8957E5?style=for-the-badge" alt="11 repos"/>
 </p>
 
 </div>
