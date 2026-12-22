@@ -117,7 +117,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/merged-14-2da44e?style=for-the-badge" alt="14 merged PRs"/>
-  <img src="https://img.shields.io/badge/repo-9-8957E5?style=for-the-badge" alt="11 repos"/>
+  <img src="https://img.shields.io/badge/repo-9-8957E5?style=for-the-badge" alt="9 repos"/>
 </p>
 
 </div>
