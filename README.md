@@ -92,7 +92,7 @@
 
 <div align="center">
 
-<p><b>16 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, pipenv, tox, sqlfluff, awesome-cpp, ai-box, music_separator_app — the small fixes that actually bit.</p>
+<p><b>18 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, pipenv, tox, sqlfluff, awesome-cpp, ai-box, music_separator_app — the small fixes that actually bit.</p>
 
 <p>
   <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links<br/>
@@ -110,11 +110,13 @@
 <p>
   <a href="https://github.com/fffaraz/awesome-cpp/pull/1943"><b>awesome-cpp#1943</b></a>: uthash · <a href="https://github.com/fffaraz/awesome-cpp/pull/1942"><b>#1942</b></a>: eventpp · <a href="https://github.com/fffaraz/awesome-cpp/pull/1941"><b>#1941</b></a>: Apache Arrow<br/>
   <a href="https://github.com/Eruditi/ai-box/pull/25"><b>ai-box#25</b></a>: key the alert store singleton by database path<br/>
-  <a href="https://github.com/Eruditi/music_separator_app/pull/1"><b>music_separator_app#1</b></a>: README & app screenshot
+  <a href="https://github.com/Eruditi/music_separator_app/pull/1"><b>music_separator_app#1</b></a>: README & app screenshot<br/>
+  <a href="https://github.com/Eruditi/ai-box/pull/39"><b>ai-box#39</b></a>: align the README with the simplified architecture<br/>
+  <a href="https://github.com/Eruditi/music_separator_app/pull/28"><b>music_separator_app#28</b></a>: correct the project structure tree
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/merged-16-2da44e?style=for-the-badge" alt="16 merged PRs"/>
+  <img src="https://img.shields.io/badge/merged-18-2da44e?style=for-the-badge" alt="18 merged PRs"/>
   <img src="https://img.shields.io/badge/repo-11-8957E5?style=for-the-badge" alt="11 repos"/>
 </p>
 
