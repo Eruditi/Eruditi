@@ -92,18 +92,24 @@
 
 <div align="center">
 
-<p><b>14 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, pipenv, tox, sqlfluff, awesome-cpp — the small fixes that actually bit.</p>
+<p><b>20 merged PRs</b> across pandas, umap, NVFlare, open-wearables, pipx, pipenv, tox, tox-docker, sqlfluff, awesome-cpp — the small fixes that actually bit.</p>
 
 <p>
   <a href="https://github.com/pandas-dev/pandas/pull/72593"><b>pandas#72593</b></a>: dead IntervalIndex anchors in docstring links<br/>
   <a href="https://github.com/lmcinnes/umap/pull/1381"><b>umap#1381</b></a>: reject mismatched-shape ndarray before fit<br/>
   <a href="https://github.com/NVIDIA/NVFlare/pull/5964"><b>NVFlare#5964</b></a>: load FedOpt config when optimizer_args is omitted<br/>
+  <a href="https://github.com/NVIDIA/NVFlare/pull/6042"><b>NVFlare#6042</b></a>: keep buckets from clients whose bin ranges differ<br/>
   <a href="https://github.com/the-momentum/open-wearables/pull/2210"><b>open-wearables#2210</b></a>: carry the sync run window on sync.completed<br/>
+  <a href="https://github.com/the-momentum/open-wearables/pull/2216"><b>open-wearables#2216</b></a>: page date-only activity bounds against the UTC cursor<br/>
   <a href="https://github.com/pypa/pipx/pull/2779"><b>pipx#2779</b></a>: list the directories a reset could not remove<br/>
   <a href="https://github.com/tox-dev/tox/pull/4760"><b>tox#4760</b></a>: mask the credentials in a rejected dependency URL<br/>
   <a href="https://github.com/tox-dev/tox/pull/4776"><b>tox#4776</b></a>: stop printing secrets from the resolved config<br/>
-  <a href="https://github.com/tox-dev/tox/pull/4786"><b>tox#4786</b></a>: expand INI ranges with spaces around the dash<br/>  <a href="https://github.com/pypa/pipenv/pull/6935"><b>pipenv#6935</b></a>: keep -e for editable deps when the directory is absent<br/>
+  <a href="https://github.com/tox-dev/tox/pull/4786"><b>tox#4786</b></a>: expand INI ranges with spaces around the dash<br/>
+  <a href="https://github.com/tox-dev/tox-docker/pull/211"><b>tox-docker#211</b></a>: normalise the exposed port protocol to lower case<br/>
+  <a href="https://github.com/pypa/pipenv/pull/6935"><b>pipenv#6935</b></a>: keep -e for editable deps when the directory is absent<br/>
+  <a href="https://github.com/pypa/pipenv/pull/6950"><b>pipenv#6950</b></a>: prefer CPython over PyPy when versions tie<br/>
   <a href="https://github.com/sqlfluff/sqlfluff/pull/9583"><b>sqlfluff#9583</b></a>: skip fixes for unparsable SQL in the Linter API<br/>
+  <a href="https://github.com/sqlfluff/sqlfluff/pull/9597"><b>sqlfluff#9597</b></a>: count the joining space when wrapping violation descriptions<br/>
   <a href="https://github.com/pypa/pipenv/pull/6932"><b>pipenv#6932</b></a>: reject a pylock that has no packages array<br/>
 </p>
 
@@ -116,7 +122,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/merged-14-2da44e?style=for-the-badge" alt="14 merged PRs"/>
+  <img src="https://img.shields.io/badge/merged-14-2da44e?style=for-the-badge" alt="20 merged PRs"/>
   <img src="https://img.shields.io/badge/repo-9-8957E5?style=for-the-badge" alt="9 repos"/>
 </p>
 
