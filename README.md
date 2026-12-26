@@ -101,6 +101,7 @@
   <a href="https://github.com/NVIDIA/NVFlare/pull/6042"><b>NVFlare#6042</b></a>: keep buckets from clients whose bin ranges differ<br/>
   <a href="https://github.com/the-momentum/open-wearables/pull/2210"><b>open-wearables#2210</b></a>: carry the sync run window on sync.completed<br/>
   <a href="https://github.com/the-momentum/open-wearables/pull/2216"><b>open-wearables#2216</b></a>: page date-only activity bounds against the UTC cursor<br/>
+  <a href="https://github.com/the-momentum/open-wearables/pull/2222"><b>open-wearables#2222</b></a>: point the svix DSN at the in-network database port<br/>
   <a href="https://github.com/pypa/pipx/pull/2779"><b>pipx#2779</b></a>: list the directories a reset could not remove<br/>
   <a href="https://github.com/tox-dev/tox/pull/4760"><b>tox#4760</b></a>: mask the credentials in a rejected dependency URL<br/>
   <a href="https://github.com/tox-dev/tox/pull/4776"><b>tox#4776</b></a>: stop printing secrets from the resolved config<br/>
@@ -122,8 +123,8 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/merged-14-2da44e?style=for-the-badge" alt="20 merged PRs"/>
-  <img src="https://img.shields.io/badge/repo-9-8957E5?style=for-the-badge" alt="9 repos"/>
+  <img src="https://img.shields.io/badge/merged-20-2da44e?style=for-the-badge" alt="20 merged PRs"/>
+  <img src="https://img.shields.io/badge/repo-10-8957E5?style=for-the-badge" alt="10 repos"/>
 </p>
 
 </div>
